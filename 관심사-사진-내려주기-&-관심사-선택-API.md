@@ -42,13 +42,35 @@
 - **End point: Post /api/v1/categories/folders**
 - Request header
   - 없음
-
-- Http status code: 201
 - Request body
 
 ```json
 {
   "category_name": ["디자인", "스포츠"]
+}
+```
+
+##  
+
+- Http status code: 201
+- Response body
+
+```json
+{
+    "code": 201,
+    "msg": "폴더 생성 성공",
+    "data": [
+    {
+      "id": 1,
+      "name": "디자인",
+      "color": "#000000",
+    },
+    {
+      "id": 2,
+      "name": "스포츠",
+      "color": "#000020",
+    }
+   ]
 }
 ```
 
