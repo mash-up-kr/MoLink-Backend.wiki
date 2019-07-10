@@ -17,17 +17,17 @@
     "data": [
       {
       "id": 1,
-      "title": "디자인",
+      "name": "디자인",
       "img_url": "https://www.scalevp.com/sites/default/files/designbig.jpg",
     	}, 
       {
       "id": 2,
-      "title": "스포츠",
+      "name": "스포츠",
       "img_url": "https://www.scalevp.com/sites/default/files/designbig.jpg",
    	 	}, 
       {
       "id": 3,
-      "title": "코스메틱",
+      "name": "코스메틱",
       "img_url": "https://www.scalevp.com/sites/default/files/designbig.jpg",
     	}
     ]
