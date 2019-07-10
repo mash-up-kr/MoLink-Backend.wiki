@@ -2,7 +2,10 @@
 
 - **End point: Post /api/v1/folders**
 - Request header 
-  - 없음
+
+|       key       |           value            |
+| :-------------: | :------------------------: |
+| phone_uuid | askdnfoas39203e |
 
 - Request body
 
@@ -34,7 +37,10 @@
 
 - **End point: PUT /api/v1/folders/{id}**
 - Request header 
-  - 없음
+
+|       key       |           value            |
+| :-------------: | :------------------------: |
+| phone_uuid | askdnfoas39203e |
 
 - Request body
 
@@ -63,7 +69,11 @@
 
 - **End point: DELETE /api/v1/folders/{id}**
 - Request header 
-  - 없음
+
+|       key       |           value            |
+| :-------------: | :------------------------: |
+| phone_uuid | askdnfoas39203e |
+
 
 - Request body
   - 없음
@@ -85,7 +95,10 @@
 
 - **End point: Get /api/v1/folders/{id}**
 - Request header 
-  - 없음
+
+|       key       |           value            |
+| :-------------: | :------------------------: |
+| phone_uuid | askdnfoas39203e |
 
 - Request body
 
