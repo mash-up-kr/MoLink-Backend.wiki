@@ -97,7 +97,7 @@
     "code": 201,
     "msg": "폴더 조회 성공",
     "data": {
-      	siblings_folders:[
+      	"siblings_folders":[
           {
             "id": 2,
             "name": "헤어스타일",
@@ -109,7 +109,7 @@
             "color": "#1DDB16"
           }
       ], 
-      	childern_folders:[
+      	"childern_folders":[
         	{
           	"id": 4,
           	"name": "립취향",
@@ -121,7 +121,7 @@
           	"color": "#FFE400"
           }
       ], 
-      links : [
+      "links" : [
           {
             "id": 1,
             "name": "2019 MLBB",
