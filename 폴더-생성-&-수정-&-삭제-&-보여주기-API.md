@@ -12,7 +12,8 @@
   ```json
   {
     "name": "네이버",
-    "color": "#FF007F"
+    "color": "#FF007F",
+    "parent_id": 1
   }
   ```
 
